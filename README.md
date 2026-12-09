@@ -1,5 +1,7 @@
 # Hi 👋, I'm Aditya Susarpatil
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Full+Stack+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies)](https://git.io/typing-svg)
+
 ### 💻 Computer Science Engineering Student | Aspiring Software Developer
 
 I'm a passionate CSE student interested in building practical web applications and exploring new technologies.
