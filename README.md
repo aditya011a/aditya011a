@@ -43,4 +43,21 @@ A clothing e-commerce website built using PHP, MySQL, HTML, CSS and JavaScript.
 
 ---
 
+### 📊 GitHub Stats
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=aditya011a&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=aditya011a\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aditya011a&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=aditya011a\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+### 🔥 GitHub Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=aditya011a&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=aditya011a\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+### 🐍 Contribution Graph
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=aditya011a&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=aditya011a\&theme=tokyo-night\&hide_border=true)" />
+\</p>
+
+
 *Always learning. Always building.*
